@@ -1,6 +1,6 @@
 module github.com/Veraticus/the-spice-must-flow
 
-go 1.23.9
+go 1.24.0
 
 require (
 	github.com/aclindsa/ofxgo v0.1.3
@@ -13,7 +13,7 @@ require (
 	github.com/spf13/cobra v1.9.1
 	github.com/spf13/viper v1.20.1
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/oauth2 v0.30.0
+	golang.org/x/oauth2 v0.31.0
 	google.golang.org/api v0.236.0
 )
 
